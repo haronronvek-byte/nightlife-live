@@ -1,48 +1,105 @@
 {
   "expo": {
-    "name": "nightlifeapp",
+    "name": "Nightlife",
+
     "slug": "nightlifeapp",
+
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "nightlifeapp",
-    "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
-    "ios": {
-      "supportsTablet": true
+
+    "runtimeVersion": {
+      "policy": "appVersion"
     },
+
+    "updates": {
+      "url": "https://u.expo.dev/2b4604eb-3c93-4627-adba-02d1709094ef"
+    },
+
+    "orientation": "portrait",
+
+    "icon": "./assets/images/icon.png",
+
+    "scheme": "nightlifeapp",
+
+    "userInterfaceStyle": "automatic",
+
+    "newArchEnabled": true,
+
+    "notification": {
+      "icon": "./assets/images/notification-icon.png",
+      "color": "#00d4ff"
+    },
+
+    "ios": {
+      "supportsTablet": true,
+
+      "bundleIdentifier": "com.nightlifeapp.app",
+
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+
+        "NSUserNotificationsUsageDescription": "Nightlife sends nightlife alerts, tickets, friend requests, and venue updates."
+      }
+    },
+
     "android": {
+      "package": "com.nightlifeapp.app",
+
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./assets/images/icon.png",
+
+        "backgroundColor": "#000000"
       },
+
+      "permissions": [
+        "NOTIFICATIONS"
+      ],
+
       "edgeToEdgeEnabled": true,
+
       "predictiveBackGestureEnabled": false
     },
+
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+
+      "favicon": "./assets/images/icon.png"
     },
+
     "plugins": [
       "expo-router",
+
+      "expo-notifications",
+
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
+          "image": "./assets/images/icon.png",
+
+          "imageWidth": 220,
+
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+
+          "backgroundColor": "#000000",
+
           "dark": {
             "backgroundColor": "#000000"
           }
         }
       ]
     ],
+
     "experiments": {
       "typedRoutes": true,
+
       "reactCompiler": true
+    },
+
+    "extra": {
+      "router": {},
+
+      "eas": {
+        "projectId": "2b4604eb-3c93-4627-adba-02d1709094ef"
+      }
     }
   }
 }
